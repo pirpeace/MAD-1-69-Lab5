@@ -29,13 +29,11 @@ class MyHomePage extends StatelessWidget {
       ),
       body: Padding(
         padding: EdgeInsets.all(16.0),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.start,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
+        child: Row(
           children: <Widget>[
-            Container(color: Colors.red, width: 50, height: 50),
-            Container(color: Colors.green, width: 100, height: 50),
-            Container(color: Colors.blue, width: 75, height: 50),
+            Icon(Icons.home, size: 40.0, color: Colors.blue),
+            Icon(Icons.search, size: 40.0, color: Colors.green),
+            Icon(Icons.person, size: 40.0, color: Colors.orange),
           ],
         ),
       ),
