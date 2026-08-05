@@ -29,11 +29,17 @@ class MyHomePage extends StatelessWidget {
       ),
       body: Padding(
         padding: EdgeInsets.all(16.0),
-        child: Column(
+        child: Row(
           children: <Widget>[
-            Icon(Icons.home, size: 40.0, color: Colors.blue),
-            Icon(Icons.search, size: 40.0, color: Colors.green),
-            Icon(Icons.person, size: 40.0, color: Colors.orange),
+            Expanded(flex: 1, child: Container(color: Colors.red, height: 100)),
+            Expanded(
+              flex: 2,
+              child: Container(color: Colors.green, height: 100),
+            ),
+            Expanded(
+              flex: 1,
+              child: Container(color: Colors.blue, height: 100),
+            ),
           ],
         ),
       ),
